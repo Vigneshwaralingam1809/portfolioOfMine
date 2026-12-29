@@ -20,6 +20,22 @@ const Projects = () => {
     //   live: '#'
     // },
     {
+      title: "DevStreak Wallet",
+      description:
+        "A full-stack developer streak reward and peer-to-peer point wallet web application. Integrates GitHub, LeetCode, and CodeChef streak tracking with Firebase Google Sign-In, interactive analytics charts, and automated PDF/Excel report exports.",
+      tech: [
+        "Java 8",
+        "Spring Boot",
+        "Spring Security",
+        "Firebase Auth",
+        "MySQL",
+        "React.js",
+
+      ],
+      githubLink: "https://github.com/vigneshwaralingam",
+      liveLink: ""
+    },
+    {
       title: "Smart Ad Muter Chrome Extension",
       description: "Developed a Chrome extension that automatically mutes loud YouTube ads while allowing them to visually play. Ensures creators receive ad impressions while viewers avoid abrupt audio disruptions by restoring volume seamlessly post-ad.",
       tech: ["JavaScript", "JSON", "HTML", "CSS"],
