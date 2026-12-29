@@ -18,7 +18,7 @@ const Hero = () => {
           </h1>
 
           <h2 className="hero-subtitle delay-300">
-            Java Full-Stack Developer
+            Java Full-Stack Developer   |   1+ Years Experience
           </h2>
 
           <p className="hero-description delay-300">
@@ -59,18 +59,18 @@ const Hero = () => {
           </div>
         </div>
 
-        <div className="hero-visual animate-fade-in delay-200">
-          {/* <div className="tech-stack-ring"> */}
-          {/* <div className="center-logo">
+        {/* <div className="hero-visual animate-fade-in delay-200">
+          <div className="tech-stack-ring">
+            <div className="center-logo">
               <Code size={48} color="var(--accent-primary)" />
-            </div> */}
-          {/* These would ideally be real logos, but we'll use stylized text/shapes for the abstract design */}
-          {/* <div className="tech-item item-1">Java</div>
+            </div>
+            These would ideally be real logos, but we'll use stylized text/shapes for the abstract design
+            <div className="tech-item item-1">Java</div>
             <div className="tech-item item-2">Spring Boot</div>
             <div className="tech-item item-3">ReactJs</div>
-            <div className="tech-item item-4">SQL</div> */}
-          {/* </div> */}
-        </div>
+            <div className="tech-item item-4">SQL</div>
+          </div>
+        </div> */}
       </div>
     </section>
   );

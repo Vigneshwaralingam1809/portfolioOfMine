@@ -8,7 +8,7 @@ const Education = () => {
       degree: 'Bachelor of Computer Science and Engineering',
       institution: 'Surya Engineering College, Erode',
       period: 'Oct 2021 - May 2025',
-      details: 'Graduated: 2025 | CGPA: 8 / 10'
+      details: 'Graduated: 2025 | CGPA: 7.97 / 10'
     },
     {
       degree: 'Higher Secondary Certificate',
@@ -37,14 +37,14 @@ const Education = () => {
     <section id="education" className="education-section">
       <div className="container">
         <h2 className="section-title">Education & Certifications</h2>
-        
+
         <div className="education-container">
           <div className="education-column">
             <div className="column-header">
               <GraduationCap size={28} className="text-gradient" />
               <h3>Academic Background</h3>
             </div>
-            
+
             <div className="edu-list">
               {education.map((edu, index) => (
                 <div key={index} className="glass-card edu-card">
@@ -58,13 +58,13 @@ const Education = () => {
               ))}
             </div>
           </div>
-          
+
           <div className="education-column">
             <div className="column-header">
               <Award size={28} className="text-gradient" />
               <h3>Certifications & Activities</h3>
             </div>
-            
+
             <div className="glass-card cert-card">
               <ul className="cert-list">
                 {certificates.map((cert, index) => (

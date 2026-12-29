@@ -7,26 +7,28 @@ const About = () => {
     {
       title: 'Backend & Frameworks',
       icon: <Server size={24} className="text-gradient" />,
-      skills: ['Java', 'Spring Boot', 'Spring Security', 'Spring Data JPA']
+      skills: ['Java', 'Spring Boot', 'Spring Security', 'Spring Data JPA', 'Hibernate',
+        'REST APIs',
+        'JWT',]
     },
     {
       title: 'Frontend & Web',
       icon: <Layout size={24} className="text-gradient" />,
-      skills: ['JavaScript', 'ReactJs', 'HTML5', 'CSS3']
+      skills: ['JavaScript', 'ReactJs', 'HTML5', 'CSS3', 'Chart.js']
     },
     {
       title: 'Databases',
       icon: <Database size={24} className="text-gradient" />,
-      skills: ['PostgreSQL', 'MySQL']
+      skills: ['PostgreSQL', 'MySQL', 'Sqlite']
     },
     {
-      title: 'TIDEs & Tools',
+      title: 'IDEs & Tools',
       icon: <Terminal size={24} className="text-gradient" />,
       skills: ['Eclipse', 'VsCode', 'Maven', 'Postman', 'Jaspersoft Studio']
     }, {
       title: 'Others',
       icon: <Terminal size={24} className="text-gradient" />,
-      skills: ['Git', 'GitHub', 'Chart.js', 'Apache POI']
+      skills: ['Git', 'GitHub', 'Git Lab', 'Apache POI']
     }
   ];
 
